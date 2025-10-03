@@ -1,0 +1,1 @@
+ C:\\Users\\AAbe\\AndroidStudioProjects\\eshop\\.dart_tool\\flutter_build\\49148a41ed710368987d1f2363ed1643\\native_assets.json: 
